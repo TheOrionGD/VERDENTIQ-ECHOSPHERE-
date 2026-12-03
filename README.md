@@ -1,8 +1,8 @@
-# VerdantIQ Ecosphere
+# Worldekov Ecosphere
 
 <div align="center">
 
-![VerdantIQ Ecosphere Banner](https://img.shields.io/badge/VerdantIQ-Ecosphere-0A1F2C?style=for-the-badge&logo=github)
+![Worldekov Ecosphere Banner](https://img.shields.io/badge/Worldekov-Ecosphere-0A1F2C?style=for-the-badge&logo=github)
 
 [![Next.js](https://img.shields.io/badge/Next.js-15-000000?style=flat-square&logo=nextdotjs)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react)](https://react.dev/)
@@ -25,13 +25,13 @@ AI-powered governance, operations, digital twin ecosystems, and decision intelli
 
 ## Overview
 
-VerdantIQ Ecosphere is an enterprise-grade multi-service platform engineered to unify institutional oversight, operations management, student engagement, residential digital twin tracking, ML-driven forecasting, security controls, and ESG compliance into a single software ecosystem. The system features a Windows 11-inspired multi-morphism user experience with desktop (Electron) and mobile (Capacitor Android) cross-platform distributions, an enterprise Java Spring Boot API Gateway for secure orchestration and RBAC, and a high-performance Python FastAPI ML Gateway for XGBoost forecasting, IsolationForest anomaly detection, MILP SCIP optimization, OCR pipeline execution, and LLM gateway routing.
+Worldekov Ecosphere is an enterprise-grade multi-service platform engineered to unify institutional oversight, operations management, student engagement, residential digital twin tracking, ML-driven forecasting, security controls, and ESG compliance into a single software ecosystem. The system features a Windows 11-inspired multi-morphism user experience with desktop (Electron) and mobile (Capacitor Android) cross-platform distributions, an enterprise Java Spring Boot API Gateway for secure orchestration and RBAC, and a high-performance Python FastAPI ML Gateway for XGBoost forecasting, IsolationForest anomaly detection, MILP SCIP optimization, OCR pipeline execution, and LLM gateway routing.
 
 The repository contains a full-stack, tri-service architecture with strict separation of concerns:
 
-- **Frontend & Cross-Platform Client ([`VerdantIQCLIENT`](VerdantIQCLIENT))**: Next.js 15, React 19, TypeScript, Tailwind CSS v4, Lucide icons, Three.js 3D visualizations, and an 8-style Morphism Engine (Obsidian Glassmorphism, Neumorphism, Claymorphism, etc.) deployed across Web, Desktop (Electron v44), and Android (Capacitor v8.5).
-- **Enterprise API Gateway ([`VerdantIQServices/sb-gateway`](VerdantIQServices/sb-gateway))**: Java 17 + Spring Boot 4.0.7 coordinating 15 domain subpackages (RBAC, Rate Limiting, Audit trails, Actuator health, MongoDB Atlas persistence, and internal service proxying).
-- **ML Intelligence Gateway ([`VerdantIQServices/ml-gateway`](VerdantIQServices/ml-gateway))**: Python 3.11 + FastAPI delivering microsecond inference for energy & resource forecasting (`forecast_v1.0.0` / `forecast_v1.1.0`), OCR document intake, MILP optimization, and AI Omnibar LLM routing (Gemini 2.4 & Groq SDK).
+- **Frontend & Cross-Platform Client ([`WorldekovCLIENT`](WorldekovCLIENT))**: Next.js 15, React 19, TypeScript, Tailwind CSS v4, Lucide icons, Three.js 3D visualizations, and an 8-style Morphism Engine (Obsidian Glassmorphism, Neumorphism, Claymorphism, etc.) deployed across Web, Desktop (Electron v44), and Android (Capacitor v8.5).
+- **Enterprise API Gateway ([`WorldekovServices/sb-gateway`](WorldekovServices/sb-gateway))**: Java 17 + Spring Boot 4.0.7 coordinating 15 domain subpackages (RBAC, Rate Limiting, Audit trails, Actuator health, MongoDB Atlas persistence, and internal service proxying).
+- **ML Intelligence Gateway ([`WorldekovServices/ml-gateway`](WorldekovServices/ml-gateway))**: Python 3.11 + FastAPI delivering microsecond inference for energy & resource forecasting (`forecast_v1.0.0` / `forecast_v1.1.0`), OCR document intake, MILP optimization, and AI Omnibar LLM routing (Gemini 2.4 & Groq SDK).
 - **Multi-Tenant MongoDB Data Layer**: 46 distinct collections spanning 8 authenticated personas with cryptographic SHA-256 audit chaining and granular tenant isolation.
 - **Automated Operations Scripts ([`script/`](script/))**: One-click orchestration batch scripts for development, production multi-service launches, Electron Windows installer packaging, and Android APK builds.
 
@@ -43,13 +43,13 @@ This platform is architected for institutional campuses, regional governance dir
 
 When building digital systems for modern educational and institutional organizations, we repeatedly encountered the same systemic problem: fragmented systems built around separate tools for reporting, operations, access management, workflow governance, and AI analytics. Teams ended up connecting spreadsheets, internal portals, legacy dashboards, and one-off scripts to compensate for gaps in a shared operating model.
 
-VerdantIQ Ecosphere was built as a response to that fragmentation. The goal was to design a platform that could support real operational workflows without sacrificing clarity, security, or usability. Instead of treating each module as an isolated feature, the system was designed as a coherent product with common identity, data integrity, policy controls, and decision intelligence shared across all layers.
+Worldekov Ecosphere was built as a response to that fragmentation. The goal was to design a platform that could support real operational workflows without sacrificing clarity, security, or usability. Instead of treating each module as an isolated feature, the system was designed as a coherent product with common identity, data integrity, policy controls, and decision intelligence shared across all layers.
 
 The project reflects a product mindset: build a system that is not only technically capable but also operationally useful to real teams. From the first wireframe to the current architecture, the emphasis has remained on reliability, data flow clarity, and ability to serve multiple stakeholders with different access needs.
 
 ### Why We Built It
 
-We built VerdantIQ Ecosphere to solve a practical problem in modern organizations: the lack of a single command surface for operational oversight, academic/departmental processes, security reporting, AI reasoning, and domain intelligence.
+We built Worldekov Ecosphere to solve a practical problem in modern organizations: the lack of a single command surface for operational oversight, academic/departmental processes, security reporting, AI reasoning, and domain intelligence.
 
 Organizations need more than isolated dashboards; they need systems that can:
 
@@ -150,7 +150,7 @@ This project is designed for developers who care about maintainability, clarity,
 
 ## Project Overview
 
-VerdantIQ Ecosphere is a multi-layer software system providing a complete operational and intelligence layer for institutions and related stakeholders. It is not just a dashboard—it is an operating system for data-driven decision flows, governance, and AI-enabled operations.
+Worldekov Ecosphere is a multi-layer software system providing a complete operational and intelligence layer for institutions and related stakeholders. It is not just a dashboard—it is an operating system for data-driven decision flows, governance, and AI-enabled operations.
 
 ### Core Product Principles
 
@@ -171,7 +171,7 @@ VerdantIQ Ecosphere is a multi-layer software system providing a complete operat
 
 ### Business Problems Solved
 
-| Problem Area | Existing Pain | VerdantIQ Approach |
+| Problem Area | Existing Pain | Worldekov Approach |
 | --- | --- | --- |
 | Operational visibility | Separate data sources and static reporting | Unified dashboards and real-time operational contexts |
 | Access governance | Scattered permissions and unclear role boundaries | Centralized policy-aware authorization |
@@ -223,12 +223,12 @@ Build a platform that combines operational intelligence, governance, AI support,
  
 | Persona / Role | Target Tenant | Primary Needs & Focus | Codebase Workspace & Route | Visual Identity Profile |
 |---|---|---|---|---|
-| **System Administrator** (`ADMIN`) | `tenant_verdantiq_core` | System-wide RBAC, rate-limiting, feature flags, emergency broadcasts, audit oversight | `/admin`, `/admin-dashboard` | Obsidian Glassmorphism + Flat Design |
+| **System Administrator** (`ADMIN`) | `tenant_worldekov_core` | System-wide RBAC, rate-limiting, feature flags, emergency broadcasts, audit oversight | `/admin`, `/admin-dashboard` | Obsidian Glassmorphism + Flat Design |
 | **Regional Authority** (`REGION`) | `tenant_tn_district_board` | Inter-campus benchmarks, EUI net-zero baselines, regional policy enforcement, campus support tickets | `/region`, `/region-dashboard` | Flat Design + Material Design |
 | **Institution Executive** (`INSTITUTION`) | `tenant_institution_org` | Campus geofence polygons, cross-dept analytics, ISO 50001 PDF reports, chiller bypass escalations | `/institution`, `/institution-dashboard` | Material Design + Layered Glassmorphism |
 | **Department Lead** (`DEPT`) | `tenant_institution_org` | Sub-cohort labs (HPC/Robotics), student proof photo verification, EcoPoints awards, facility cases | `/dept`, `/dept-dashboard` | Neumorphism + Flat Design |
 | **ESG Auditor** (`AUDIT`) | `tenant_institution_org` | Data lineage graph (Meter $\to$ OCR $\to$ GRI), immutable SHA-256 hash chains, PII-scrubbed logs | `/audit`, `/audit-dashboard` | Flat Design + Frosted Glassmorphism |
-| **MLOps Architect** (`MLOPS`) | `tenant_verdantiq_core` | XGBoost v2.4 forecasters, IsolationForest models, canary traffic splits (90/10), AI Omnibar routing | `/mlops`, `/mlops-dashboard` | Material Design + Glassmorphism |
+| **MLOps Architect** (`MLOPS`) | `tenant_worldekov_core` | XGBoost v2.4 forecasters, IsolationForest models, canary traffic splits (90/10), AI Omnibar routing | `/mlops`, `/mlops-dashboard` | Material Design + Glassmorphism |
 | **Student** (`STUDENT`) | `tenant_institution_org` | West Village Dorm digital twin (142W), campus green challenges, EcoPoints streaks, academic projects | `/student`, `/student-dashboard` | Claymorphism + Soft Neumorphism |
 | **Household Resident** (`HOUSEHOLD`/`USER`) | `tenant_res_user` | Eco-Residence digital twin, smart meter & EV charger telemetry, vampire load reduction, green marketplace | `/dashboard`, `/household-dashboard` | Polymorphic Glassmorphism + Material |
 
@@ -240,10 +240,10 @@ Build a platform that combines operational intelligence, governance, AI support,
 
 ```mermaid
 flowchart LR
-    User[Users / Admins / Students / Staff] --> FE[Next.js Frontend\nVerdantIQCLIENT]
-    FE --> GW[Spring Boot API Gateway\nVerdantIQServices/sb-gateway]
+    User[Users / Admins / Students / Staff] --> FE[Next.js Frontend\nWorldekovCLIENT]
+    FE --> GW[Spring Boot API Gateway\nWorldekovServices/sb-gateway]
     GW --> AUTH[Auth & Policy Layer]
-    GW --> ML[FastAPI ML Gateway\nVerdantIQServices/ml-gateway]
+    GW --> ML[FastAPI ML Gateway\nWorldekovServices/ml-gateway]
     GW --> DB[(MongoDB / Atlas)]
     ML --> MODELS[Model Store / Forecasting / OCR / Optimization]
     ML --> LLM[LLM / AI Services]
@@ -327,7 +327,7 @@ sequenceDiagram
 
 ### 1. Frontend Application
 
-The frontend is implemented in the [VerdantIQCLIENT](VerdantIQCLIENT) directory. It is a Next.js application built around route-driven dashboards, institutional modules, and feature-specific UI experiences.
+The frontend is implemented in the [WorldekovCLIENT](WorldekovCLIENT) directory. It is a Next.js application built around route-driven dashboards, institutional modules, and feature-specific UI experiences.
 
 It includes:
 
@@ -340,7 +340,7 @@ It includes:
 
 ### 2. API Gateway
 
-The Java gateway lives in [VerdantIQServices/sb-gateway](VerdantIQServices/sb-gateway). It coordinates most application traffic and provides:
+The Java gateway lives in [WorldekovServices/sb-gateway](WorldekovServices/sb-gateway). It coordinates most application traffic and provides:
 
 - dependency injection for service boundaries,
 - route management,
@@ -353,7 +353,7 @@ The Java gateway lives in [VerdantIQServices/sb-gateway](VerdantIQServices/sb-ga
 
 ### 3. ML Gateway
 
-The Python service is in [VerdantIQServices/ml-gateway](VerdantIQServices/ml-gateway). It provides:
+The Python service is in [WorldekovServices/ml-gateway](WorldekovServices/ml-gateway). It provides:
 
 - FastAPI route exposure,
 - model loading and metadata handling,
@@ -386,7 +386,7 @@ These domain modules are intentionally separated to improve maintainability and 
  
 +## Windows 11 Multi-Morphism Design System
 +
-+VerdantIQ Ecosphere implements a native Windows 11-inspired desktop computing experience with an **8-Style Multi-Morphism Design Engine** that dynamically adapts its visual and tactile language based on the authenticated user's role, task, and security context:
++Worldekov Ecosphere implements a native Windows 11-inspired desktop computing experience with an **8-Style Multi-Morphism Design Engine** that dynamically adapts its visual and tactile language based on the authenticated user's role, task, and security context:
 +
 +### 1. The 8 Morphism Styles
 +
@@ -417,7 +417,7 @@ These domain modules are intentionally separated to improve maintainability and 
  ├── .gitignore                            # Workspace git ignore rules
  ├── LICENSE                               # MIT License
  ├── README.md                             # Comprehensive system architecture & developer guide
- ├── VerdantIQ_System_Tracker_and_Roadmap.xlsx # Detailed system tracker & delivery roadmap
+ ├── Worldekov_System_Tracker_and_Roadmap.xlsx # Detailed system tracker & delivery roadmap
  ├── DESIGN                                # Windows 11 Multi-Morphism master design spec
  ├── ICON                                  # Lucide & iconography mapping specifications
  ├── script/                               # Automated multi-service operational scripts
@@ -428,10 +428,10 @@ These domain modules are intentionally separated to improve maintainability and 
  │   └── start_electron_desktop.bat        # Launches native Electron desktop connected to live services
  ├── Software/                             # Packaged distribution artifacts & seed guides
  │   ├── SEED_DATA_GUIDE.md                # 8 Persona logins, 46 collections, 206+ seed docs
- │   ├── VerdantIQ 1.0.3.exe               # Windows desktop installer
- │   ├── VerdantIQ-1.0.3-win.zip           # Windows portable desktop release bundle
- │   └── VerdantIQ-1.0.3-android-release-signed.apk # Android mobile application release package
- ├── VerdantIQCLIENT/                      # Next.js 15 + Electron + Capacitor Frontend Client
+ │   ├── Worldekov 1.0.3.exe               # Windows desktop installer
+ │   ├── Worldekov-1.0.3-win.zip           # Windows portable desktop release bundle
+ │   └── Worldekov-1.0.3-android-release-signed.apk # Android mobile application release package
+ ├── WorldekovCLIENT/                      # Next.js 15 + Electron + Capacitor Frontend Client
  │   ├── .env                              # Client API connection & environment config
  │   ├── capacitor.config.ts               # Capacitor Android bridge configuration
  │   ├── electron/                         # Native Electron desktop process
@@ -469,7 +469,7 @@ These domain modules are intentionally separated to improve maintainability and 
  │   ├── docs/API_CONTRACT.md              # Client-to-Gateway API contract definitions
  │   └── scripts/seed_database.js          # MongoDB seed automation script
  │
- ├── VerdantIQServices/                    # Backend Microservices
+ ├── WorldekovServices/                    # Backend Microservices
  │   ├── ml-gateway/                       # Python 3.11 + FastAPI ML Gateway (Port 8000)
  │   │   ├── pyproject.toml                # Dependencies (XGBoost, OR-Tools, Tesseract, etc.)
  │   │   ├── app/
@@ -482,7 +482,7 @@ These domain modules are intentionally separated to improve maintainability and 
  │   │
  │   └── sb-gateway/                       # Java 17 + Spring Boot 4.0.7 API Gateway (Port 8080)
  │       ├── pom.xml                       # Maven POM (Spring Data MongoDB, Security, Actuator)
- │       ├── src/main/java/com/verdantiq/gateway/
+ │       ├── src/main/java/com/worldekov/gateway/
  │       │   ├── GatewayApplication.java   # Spring Boot bootstrap
  │       │   ├── activity/                 # Performed action tracking & student activity logs
  │       │   ├── admin/                    # System RBAC schemas, rate limits, broadcasts
@@ -545,7 +545,7 @@ These domain modules are intentionally separated to improve maintainability and 
  
  | Component | Technology | Purpose in System |
  | --- | --- | --- |
- | Primary Database | MongoDB Atlas / Local MongoDB (`VerdantIQ`) | 46 specialized domain collections, GeoJSON polygons |
+ | Primary Database | MongoDB Atlas / Local MongoDB (`Worldekov`) | 46 specialized domain collections, GeoJSON polygons |
  | Authentication | JWT + Custom Spring Security Filters | HMAC-SHA256 signed stateless tokens (`JWT_SECRET`) |
  | Internal Auth | `INTERNAL_SERVICE_KEY` | Header-based secure communication between Gateway and ML Service |
  | Audit Chaining | SHA-256 Cryptographic Hash Chaining | Immutable audit trails preventing historical log tampering |
@@ -560,20 +560,20 @@ These domain modules are intentionally separated to improve maintainability and 
  
  | Role | Login Email | Default Password | Tenant Context | Seeded Name & Organization | Primary Performed Actions Seeded |
  |---|---|---|---|---|---|
- | **`ADMIN`** | `admin@verdantiq.io` | `AdminPassword2026!` | `tenant_verdantiq_core` | **Alexander Vance**<br/>Core System Authority | Defined 8 RBAC schemas, 6 rate-limit rules, published 4 system broadcasts, approved elevated grants, logged 6 unredacted audit trails |
+ | **`ADMIN`** | `admin@worldekov.io` | `AdminPassword2026!` | `tenant_worldekov_core` | **Alexander Vance**<br/>Core System Authority | Defined 8 RBAC schemas, 6 rate-limit rules, published 4 system broadcasts, approved elevated grants, logged 6 unredacted audit trails |
  | **`REGION`** | `region@tn.gov.in` | `RegionPassword2026!` | `tenant_tn_district_board` | **Dr. K. Senthil Nathan**<br/>State District Board 1 | Monitored 4 campus domains, established Net-Zero 2026 EUI baselines ($110\text{ kWh/m}^2$), created Spring Cup Challenge, approved tenants |
  | **`INSTITUTION`** | `admin@institution.org` | `InstitutionPassword2026!` | `tenant_institution_org` | **Dr. Eleanor Vance**<br/>Pacific State University | Mapped GPS geofence boundary polygons, aggregated 4 department metrics, scheduled automated ISO 50001 PDF delivery |
  | **`DEPT`** | `dept@institution.org` | `DeptPassword2026!` | `tenant_institution_org` | **Prof. Marcus Sterling**<br/>Facility Science & CS Labs | Formed 3 sub-cohorts (CS HPC Lab), verified student action proof photos (36 kWh saved), awarded 460+ EcoPoints, resolved equipment cases |
  | **`AUDIT`** | `auditor@esg-verify.org` | `AuditorPassword2026!` | `tenant_institution_org` | **Elena Rostova**<br/>ESG Verification Directorate | Requested sub-meter logs, verified data lineage nodes (Meter $\to$ OCR $\to$ GRI), checked SHA-256 hash chains, signed annual ESG statements |
- | **`MLOPS`** | `mlops@verdantiq.io` | `MlopsPassword2026!` | `tenant_verdantiq_core` | **Tariq Al-Mansoor**<br/>Applied AI Systems | Registered XGBoost v2.4 forecasters, set 90/10 canary deployments, tuned MILP SCIP optimization weights ($w_{\text{carbon}}=0.5, w_{\text{cost}}=0.3$) |
+ | **`MLOPS`** | `mlops@worldekov.io` | `MlopsPassword2026!` | `tenant_worldekov_core` | **Tariq Al-Mansoor**<br/>Applied AI Systems | Registered XGBoost v2.4 forecasters, set 90/10 canary deployments, tuned MILP SCIP optimization weights ($w_{\text{carbon}}=0.5, w_{\text{cost}}=0.3$) |
  | **`STUDENT`** | `student@institution.org` | `StudentPassword2026!` | `tenant_institution_org` | **Maya Lin**<br/>West Village Dorm 304B | Monitored digital twin dorm room (142W, 22.1°C), joined 3 campus challenges, published PV research paper, logged 30 daily eco-actions |
- | **`HOUSEHOLD`** | `user@verdantiq.org` | `UserPassword2026!` | `tenant_res_user` | **David & Sarah Chen**<br/>Eco-Residence hh-101 | Configured 2,400 sq ft smart home, linked Emporia Vue meter & Tesla EV charger, reduced vampire load by 25%, earned 2,800 EcoPoints |
+ | **`HOUSEHOLD`** | `user@worldekov.org` | `UserPassword2026!` | `tenant_res_user` | **David & Sarah Chen**<br/>Eco-Residence hh-101 | Configured 2,400 sq ft smart home, linked Emporia Vue meter & Tesla EV charger, reduced vampire load by 25%, earned 2,800 EcoPoints |
  
  ### How to Seed the Database
  
  ```bash
  # Option 1: Using the Frontend Seed Script
- cd VerdantIQCLIENT
+ cd WorldekovCLIENT
  npm run seed
  
  # Option 2: Using the REST API
@@ -588,24 +588,24 @@ These domain modules are intentionally separated to improve maintainability and 
  
  ### Windows Desktop Application (Electron v44)
  - **Pre-built Installers**: Located in [`Software/`](Software/):
-   - [`VerdantIQ 1.0.3.exe`](Software/VerdantIQ%201.0.3.exe) (NSIS Windows Installer)
-   - [`VerdantIQ-1.0.3-win.zip`](Software/VerdantIQ-1.0.3-win.zip) (Portable distribution)
+   - [`Worldekov 1.0.3.exe`](Software/Worldekov%201.0.3.exe) (NSIS Windows Installer)
+   - [`Worldekov-1.0.3-win.zip`](Software/Worldekov-1.0.3-win.zip) (Portable distribution)
  - **Desktop Launcher**: Double-click [`script/start_electron_desktop.bat`](script/start_electron_desktop.bat) to launch the native desktop window connected to live cloud services.
  - **Build from Source**:
    ```bash
-   cd VerdantIQCLIENT
+   cd WorldekovCLIENT
    npm run desktop:build
    ```
  
  ### Android Mobile Application (Capacitor v8.5)
- - **Pre-built APK**: [`Software/VerdantIQ-1.0.3-android-release-signed.apk`](Software/VerdantIQ-1.0.3-android-release-signed.apk)
+ - **Pre-built APK**: [`Software/Worldekov-1.0.3-android-release-signed.apk`](Software/Worldekov-1.0.3-android-release-signed.apk)
  - **Build from Source**: Run [`script/build_android_app.bat`](script/build_android_app.bat) to auto-detect the Android SDK, sync Capacitor web assets, and compile debug and release APKs via Gradle:
    ```bash
    script\build_android_app.bat
    ```
    Install on a connected device via ADB:
    ```bash
-   adb install VerdantIQCLIENT\android\app\build\outputs\apk\debug\app-debug.apk
+   adb install WorldekovCLIENT\android\app\build\outputs\apk\debug\app-debug.apk
    ```
 
 ---
@@ -627,21 +627,21 @@ Before running the project locally, ensure the following are installed:
 ### Clone
 
 ```bash
-git clone https://github.com/TheOrionGD/VERDENTIQ-ECHOSPHERE.git
-cd VERDENTIQ-ECHOSPHERE
+git clone https://github.com/TheOrionGD/Worldekov.git
+cd Worldekov
 ```
 
 ### Install Frontend Dependencies
 
 ```bash
-cd VerdantIQCLIENT
+cd WorldekovCLIENT
 npm install
 ```
 
 ### Install Python Dependencies
 
 ```bash
-cd VerdantIQServices/ml-gateway
+cd WorldekovServices/ml-gateway
 python -m venv .venv
 source .venv/bin/activate   # Linux/macOS
 # or .venv\Scripts\activate  # Windows
@@ -652,7 +652,7 @@ pip install -e .
 ### Build Java Gateway
 
 ```bash
-cd VerdantIQServices/sb-gateway
+cd WorldekovServices/sb-gateway
 ./mvnw clean install
 ```
 
@@ -732,9 +732,9 @@ This interactive launcher prompts for execution mode:
 
 | Service | Architecture | Local Port | Live Cloud Deployment (Render) | Swagger / Health |
 | --- | --- | --- | --- | --- |
-| **Frontend Client** | Next.js 15 / React 19 | `http://localhost:3000` | [https://verdantiq-client.onrender.com](https://verdantiq-client.onrender.com) | `/api/health` |
-| **API Gateway** | Java 17 / Spring Boot 4.0.7 | `http://localhost:8080` | [https://verdantiq-sb-gateway.onrender.com](https://verdantiq-sb-gateway.onrender.com) | `/actuator/health` |
-| **ML Gateway** | Python 3.11 / FastAPI | `http://localhost:8000` | [https://verdantiq-ml-gateway.onrender.com](https://verdantiq-ml-gateway.onrender.com) | `/docs`, `/health` |
+| **Frontend Client** | Next.js 15 / React 19 | `http://localhost:3000` | [https://worldekov-client.onrender.com](https://worldekov-client.onrender.com) | `/api/health` |
+| **API Gateway** | Java 17 / Spring Boot 4.0.7 | `http://localhost:8080` | [https://worldekov-sb-gateway.onrender.com](https://worldekov-sb-gateway.onrender.com) | `/actuator/health` |
+| **ML Gateway** | Python 3.11 / FastAPI | `http://localhost:8000` | [https://worldekov-ml-gateway.onrender.com](https://worldekov-ml-gateway.onrender.com) | `/docs`, `/health` |
 
 ### Manual Startup Sequence (Individual Services)
 
@@ -742,29 +742,29 @@ If you prefer launching each microservice manually in separate terminals:
 
 ```powershell
 # 1. ML Gateway (FastAPI — Port 8000)
-cd VerdantIQServices/ml-gateway
+cd WorldekovServices/ml-gateway
 uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 
 # 2. Spring Boot Gateway (Java — Port 8080)
-cd VerdantIQServices/sb-gateway
+cd WorldekovServices/sb-gateway
 .\mvnw.cmd spring-boot:run
 
 # 3. Next.js Client (Port 3000)
-cd VerdantIQCLIENT
+cd WorldekovCLIENT
 npm run dev
 ```
 
 #### 2. Start Spring Boot Gateway
 
 ```bash
-cd VerdantIQServices/sb-gateway
+cd WorldekovServices/sb-gateway
 ./mvnw spring-boot:run
 ```
 
 #### 3. Start Frontend
 
 ```bash
-cd VerdantIQCLIENT
+cd WorldekovCLIENT
 npm run dev
 ```
 
@@ -809,7 +809,7 @@ The application uses reusable patterns such as:
 ### Frontend Development Workflow
 
 ```bash
-cd VerdantIQCLIENT
+cd WorldekovCLIENT
 npm run dev
 npm run build
 npm run lint
@@ -818,8 +818,8 @@ npm run lint
 ### Common Frontend Notes
 
 - UI routes are organized by business role and domain.
-- Shared assets live under [VerdantIQCLIENT/components](VerdantIQCLIENT/components).
-- Service-layer logic is separated into [VerdantIQCLIENT/lib](VerdantIQCLIENT/lib).
+- Shared assets live under [WorldekovCLIENT/components](WorldekovCLIENT/components).
+- Service-layer logic is separated into [WorldekovCLIENT/lib](WorldekovCLIENT/lib).
 - Context providers centralize state concerns for auth, theme, and voice interactions.
 
 ---
@@ -851,7 +851,7 @@ The Spring Boot gateway acts as the central orchestration layer between the UI a
 ### Basic Run Command
 
 ```bash
-cd VerdantIQServices/sb-gateway
+cd WorldekovServices/sb-gateway
 ./mvnw spring-boot:run
 ```
 
@@ -892,7 +892,7 @@ The ML service provides model-based intelligence to the broader system. It is in
 ### Model Store Hierarchy
 
 ```text
-VerdantIQServices/ml-gateway/app/model_store/
+WorldekovServices/ml-gateway/app/model_store/
 ├── forecast_v1.0.0/
 │   ├── metadata.json       # Version, training metrics (MAE/RMSE), feature schema
 │   └── model.pkl           # Trained Scikit-Learn/XGBoost estimator
@@ -907,9 +907,9 @@ VerdantIQServices/ml-gateway/app/model_store/
 
 ### Database Strategy & 46 MongoDB Collections
 
-The system utilizes MongoDB Atlas (and local MongoDB) with database name `VerdantIQ` across **46 domain-separated collections**, organized by persona and operational governance:
+The system utilizes MongoDB Atlas (and local MongoDB) with database name `Worldekov` across **46 domain-separated collections**, organized by persona and operational governance:
 
-| Domain / Category | Collections | Key Entity Models (`com.verdantiq.gateway`) |
+| Domain / Category | Collections | Key Entity Models (`com.worldekov.gateway`) |
 | --- | --- | --- |
 | **System Governance & RBAC** | `users`, `rbacschemaroles`, `ratelimitrules`, `featureflags`, `accessgrants` | `User.java`, `RBACSchemaRole.java`, `RateLimitRule.java`, `FeatureFlag.java` |
 | **Regional Administration** | `institutions`, `domainoversightrecords`, `regionalpolicyconfigs`, `regionalbenchmarks`, `growthtrenddatapoints`, `sharedchallengetemplates`, `tenantrequests`, `supporttickets` | `InstitutionRecord.java`, `DomainOversightRecord.java`, `RegionalPolicyConfig.java`, `RegionalBenchmark.java` |
@@ -1036,7 +1036,7 @@ curl -X GET "http://localhost:8080/api/health" \
 
 ### API Documentation
 
-- Frontend-facing API documentation is present in [VerdantIQCLIENT/docs/API_CONTRACT.md](VerdantIQCLIENT/docs/API_CONTRACT.md)
+- Frontend-facing API documentation is present in [WorldekovCLIENT/docs/API_CONTRACT.md](WorldekovCLIENT/docs/API_CONTRACT.md)
 - FastAPI automatically serves OpenAPI docs at the Python service
 - Spring Boot integrates with OpenAPI tooling for gateway docs
 
@@ -1105,19 +1105,19 @@ node script/scan_seed_mock_data.js
 node script/scan_seed_mock_data.js --strict
 
 # Frontend validation
-cd VerdantIQCLIENT
+cd WorldekovCLIENT
 npx tsc --noEmit
 npm run build
 npm run lint
 ```
 
 ```bash
-cd VerdantIQServices/ml-gateway
+cd WorldekovServices/ml-gateway
 python -m pytest
 ```
 
 ```bash
-cd VerdantIQServices/sb-gateway
+cd WorldekovServices/sb-gateway
 ./mvnw test
 ```
 
@@ -1303,7 +1303,7 @@ The repository supports a straightforward GitHub CLI workflow for day-to-day mai
 ### Small Project Description
 
 ```bash
-gh repo edit --description "VerdantIQ Ecosphere is an AI-powered institutional operations and decision intelligence platform built with Next.js, Spring Boot, FastAPI, and MongoDB."
+gh repo edit --description "Worldekov Ecosphere is an AI-powered institutional operations and decision intelligence platform built with Next.js, Spring Boot, FastAPI, and MongoDB."
 ```
 
 ### Add Topics
@@ -1404,9 +1404,9 @@ These commands are especially useful when the repository is used as a shared pro
 
 ## FAQ
 
-### What is VerdantIQ Ecosphere?
+### What is Worldekov Ecosphere?
 
-VerdantIQ Ecosphere is a multi-service software platform for institutional operations, governance, AI assistance, and decision support.
+Worldekov Ecosphere is a multi-service software platform for institutional operations, governance, AI assistance, and decision support.
 
 ### Why does it use multiple services?
 
@@ -1491,13 +1491,13 @@ The repository includes high-resolution captures of the live production interfac
 node script/scan_seed_mock_data.js
 
 # frontend
-cd VerdantIQCLIENT && npm install && npm run dev
+cd WorldekovCLIENT && npm install && npm run dev
 
 # ML service
-cd VerdantIQServices/ml-gateway && python -m uvicorn app.main:app --host 0.0.0.0 --port 8000
+cd WorldekovServices/ml-gateway && python -m uvicorn app.main:app --host 0.0.0.0 --port 8000
 
 # gateway
-cd VerdantIQServices/sb-gateway && ./mvnw spring-boot:run
+cd WorldekovServices/sb-gateway && ./mvnw spring-boot:run
 ```
 
 ### Git Commands
@@ -1521,7 +1521,7 @@ gh pr create --base main --head feature/branch-name --title "Feature update" --b
 
 ## Final Message
 
-VerdantIQ Ecosphere is a platform built around practical operational intelligence. It combines a strong frontend experience, a backend coordination layer, and ML-powered capabilities to support modern institutional and decision-driven work. The project is designed to be extensible, maintainable, and production-aware while remaining approachable for contributors and stakeholders alike.
+Worldekov Ecosphere is a platform built around practical operational intelligence. It combines a strong frontend experience, a backend coordination layer, and ML-powered capabilities to support modern institutional and decision-driven work. The project is designed to be extensible, maintainable, and production-aware while remaining approachable for contributors and stakeholders alike.
 
 The architecture and documentation in this repository are intended to make it easier to understand the system, operate it locally, contribute responsibly, and evolve it into a stronger product over time.
 
@@ -1529,13 +1529,13 @@ The architecture and documentation in this repository are intended to make it ea
 
 ## Repository Summary
 
-- **Project**: VerdantIQ Ecosphere
+- **Project**: Worldekov Ecosphere
 - **Type**: Enterprise-grade AI operations, governance & digital twin multi-service ecosystem
 - **Frontend & Clients**: Next.js 15 (React 19, TypeScript, Tailwind CSS v4, Three.js) + Native Windows Desktop (Electron v44.5) + Native Mobile (Capacitor Android v8.5)
 - **UI Architecture**: Windows 11 Multi-Morphism Engine (Obsidian Glassmorphism, Neumorphism, Claymorphism, Material, Flat) + Command Palette (`Ctrl + K`) + Rotary Navigation
 - **Enterprise API Gateway**: Java 17 + Spring Boot 4.0.7 (15 domain subpackages, Actuator health, Spring Security JWT, Rate Limiting)
 - **ML Intelligence Gateway**: Python 3.11 + FastAPI (XGBoost forecasting, IsolationForest anomaly detection, MILP SCIP optimization, Tesseract OCR, Gemini/Groq LLM Gateway)
-- **Persistence Layer**: MongoDB Atlas / Local (`VerdantIQ`) spanning 46 collections with cryptographic SHA-256 audit chaining
+- **Persistence Layer**: MongoDB Atlas / Local (`Worldekov`) spanning 46 collections with cryptographic SHA-256 audit chaining
 - **Pre-provisioned Personas**: 8 distinct roles (`ADMIN`, `REGION`, `INSTITUTION`, `DEPT`, `AUDIT`, `MLOPS`, `STUDENT`, `HOUSEHOLD`) with 206+ seeded real-world actions
 
 This README has been fully synchronized against the active codebase architecture, real package dependencies, and production deployment topologies.

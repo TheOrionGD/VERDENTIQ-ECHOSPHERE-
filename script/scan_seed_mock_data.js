@@ -3,7 +3,7 @@
 /**
  * Audit and Detection Script: Sample, Seed, Default, and Mock Data Finder
  *
- * Scans the codebase across VerdantIQCLIENT and VerdantIQServices for:
+ * Scans the codebase across WorldekovCLIENT and WorldekovServices for:
  * 1. Hardcoded mock arrays / objects (e.g. SEEDED_*, MOCK_*, SAMPLE_*, dummyData)
  * 2. Hardcoded fallback fake entities (names, dummy accounts, synthetic records)
  * 3. Default constant data arrays injected into UI views or routes
@@ -24,12 +24,12 @@ const IS_JSON = ARGS.includes('--json');
 const PROJECT_ROOT = path.resolve(__dirname, '..');
 
 const SCAN_DIRS = [
-  path.join(PROJECT_ROOT, 'VerdantIQCLIENT', 'app'),
-  path.join(PROJECT_ROOT, 'VerdantIQCLIENT', 'components'),
-  path.join(PROJECT_ROOT, 'VerdantIQCLIENT', 'lib'),
-  path.join(PROJECT_ROOT, 'VerdantIQCLIENT', 'context'),
-  path.join(PROJECT_ROOT, 'VerdantIQServices', 'ml-gateway', 'app'),
-  path.join(PROJECT_ROOT, 'VerdantIQServices', 'sb-gateway', 'src'),
+  path.join(PROJECT_ROOT, 'WorldekovCLIENT', 'app'),
+  path.join(PROJECT_ROOT, 'WorldekovCLIENT', 'components'),
+  path.join(PROJECT_ROOT, 'WorldekovCLIENT', 'lib'),
+  path.join(PROJECT_ROOT, 'WorldekovCLIENT', 'context'),
+  path.join(PROJECT_ROOT, 'WorldekovServices', 'ml-gateway', 'app'),
+  path.join(PROJECT_ROOT, 'WorldekovServices', 'sb-gateway', 'src'),
 ];
 
 const IGNORED_DIRS = new Set([
@@ -48,9 +48,9 @@ const IGNORED_DIRS = new Set([
 
 // Exclude standalone DB seed migration routes / seeding utilities from flagging
 const EXCLUDED_PATHS = [
-  path.normalize('VerdantIQCLIENT/app/api/db/seed/route.ts'),
-  path.normalize('VerdantIQCLIENT/app/api/db/init/route.ts'),
-  path.normalize('VerdantIQCLIENT/scripts/seed_database.js'),
+  path.normalize('WorldekovCLIENT/app/api/db/seed/route.ts'),
+  path.normalize('WorldekovCLIENT/app/api/db/init/route.ts'),
+  path.normalize('WorldekovCLIENT/scripts/seed_database.js'),
 ];
 
 const EXTENSIONS = new Set(['.ts', '.tsx', '.js', '.jsx', '.py', '.java']);
@@ -156,7 +156,7 @@ if (IS_JSON) {
   console.log(JSON.stringify(findings, null, 2));
 } else {
   console.log('='.repeat(70));
-  console.log('  VERDANTIQ ZERO-MOCK / ZERO-SEED CODEBASE AUDITOR');
+  console.log('  WORLDEKOV ZERO-MOCK / ZERO-SEED CODEBASE AUDITOR');
   console.log('='.repeat(70));
   console.log(`Directories Scanned : ${SCAN_DIRS.length}`);
   console.log(`Strict Mode         : ${IS_STRICT ? 'ENABLED' : 'DISABLED (seeding routes excluded)'}`);

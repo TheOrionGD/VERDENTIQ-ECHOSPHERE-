@@ -1,11 +1,11 @@
-name: Deploy VerdantIQReactClient to GitHub Pages
+name: Deploy WorldekovReactClient to GitHub Pages
 
 on:
   push:
     branches:
       - theoriongd
     paths:
-      - 'VerdantIQReactClient/**'
+      - 'WorldekovReactClient/**'
       - '.github/workflows/deploy-pages.yml'
   workflow_dispatch:
 
@@ -30,21 +30,21 @@ jobs:
         with:
           node-version: 20
           cache: 'npm'
-          cache-dependency-path: VerdantIQReactClient/package-lock.json
+          cache-dependency-path: WorldekovReactClient/package-lock.json
 
       - name: Install dependencies
-        working-directory: VerdantIQReactClient
+        working-directory: WorldekovReactClient
         run: npm ci
 
       - name: Build Vite App
-        working-directory: VerdantIQReactClient
+        working-directory: WorldekovReactClient
         run: npm run build
 
       - name: Setup output directory structure for Pages
         run: |
-          mkdir -p _site/VerdantIQReactClient
-          cp -r VerdantIQReactClient/dist/* _site/VerdantIQReactClient/
-          cp VerdantIQReactClient/dist/index.html _site/index.html
+          mkdir -p _site/WorldekovReactClient
+          cp -r WorldekovReactClient/dist/* _site/WorldekovReactClient/
+          cp WorldekovReactClient/dist/index.html _site/index.html
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
